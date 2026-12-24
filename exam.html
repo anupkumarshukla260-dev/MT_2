@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Menu Styles</title>
+    <style>
+        body {
+            margin: 20px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .section {
+            border: 1px solid black;
+            margin: 15px 0;
+            padding: 10px;
+        }
+        .block-section {
+            background-color: rgba(202, 23, 202, 0.204);
+        }
+        .inline-section {
+            background-color: rgba(133, 149, 108, 0.342);
+        }
+        .inline-block-section {
+            background-color: rgba(212, 185, 134, 0.273);
+        }
+        .section p {
+            font-size: 12px;
+            margin: 10px 0 0 0;
+        }
+        .title {
+            font-weight: bold;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+        span {
+            width: 120px;
+            height: 25px;
+            padding: 8px;
+            margin: 3px;
+            background-color: blue;
+            color: white;
+            font-size: 13px;
+        }
+
+        .block span {
+            display: block;
+        }
+        .inline span {
+            display: inline;
+        }
+        .inline-block span {
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Website Menu Styles</h1>
+
+    <div class="section block-section">
+        <div class="title">display: block</div>
+        <div class="block">
+            <span>Home</span>
+            <span>About</span>
+            <span>Contact</span>
+        </div>
+        <p>Menu items appear one below another.</p>
+    </div>
+
+    <div class="section inline-section">
+        <div class="title">display: inline</div>
+        <div class="inline">
+            <span>Home</span>
+            <span>About</span>
+            <span>Contact</span>
+        </div>
+        <p>Items sit in one line. Width and height are ignored.</p>
+    </div>
+
+    <div class="section inline-block-section">
+        <div class="title">display: inline-block</div>
+        <div class="inline-block">
+            <span>Home</span>
+            <span>About</span>
+            <span>Contact</span>
+        </div>
+        <p>Items sit in one line with equal size.</p>
+    </div>
+
+</body>
+</html>
